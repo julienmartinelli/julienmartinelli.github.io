@@ -28,13 +28,11 @@ Besides, for a few years now, I have been cultivating a passion for indoor bould
 
 ## News
 
-### A new preprint on in-context optimization!
+### Two papers accepted at ICLR! See you in SF!
+
+A. Hartikainen, **J. Martinelli**, M. Balik, Harri Lähdesmäki. JointTimePFN: amortized joint prediction on partially observed multivariate time series.
 
 Q-A. Nguyen, X. Zhang, D. Huang,  **J. Martinelli**<sup>°</sup>, S. Kaski<sup>°</sup>. [In-context Batch Black-Box Optimization via Flow Matching](https://arxiv.org/pdf/2610.20138).
-
-### One paper accepted to Neurips! 
-
-N. Blumer, **J. Martinelli**, and S. Kaski. [In-Context Black-Box Optimization with Unreliable Feedback](https://arxiv.org/abs/2605.06187). Stay tuned for camera-ready version!
 
 <!-- ### Recruitment call
 
