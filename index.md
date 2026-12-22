@@ -28,6 +28,10 @@ Besides, for a few years now, I have been cultivating a passion for indoor bould
 
 ## News
 
+### A paper accepted for publication in [*Statistics in Medicine*](https://onlinelibrary.wiley.com/journal/10970258)!
+
+**J. Martinelli**, I. Rebai, D. W. Haas, J. Bertrand [Joint Bayesian Inference of Genetic Effect Sizes and PK Parameters in Nonlinear Mixed-Effects Models](https://arxiv.org/abs/2604.14364) (pre-rebuttal version, final version arriving soon).
+
 ### Two papers accepted at ICLR! See you in SF!
 
 A. Hartikainen, **J. Martinelli**, M. Balik, H. Lähdesmäki. [Joint Prior-Fitted Prediction for Partially Observed Multivariate Time Series
