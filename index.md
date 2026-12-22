@@ -30,12 +30,11 @@ Besides, for a few years now, I have been cultivating a passion for indoor bould
 
 ### A paper accepted for publication in [*Statistics in Medicine*](https://onlinelibrary.wiley.com/journal/10970258)!
 
-**J. Martinelli**, I. Rebai, D. W. Haas, J. Bertrand [Joint Bayesian Inference of Genetic Effect Sizes and PK Parameters in Nonlinear Mixed-Effects Models](https://arxiv.org/abs/2604.14364) (pre-rebuttal version, final version arriving soon).
+**J. Martinelli**, I. Rebai, D. W. Haas, J. Bertrand. [Joint Bayesian Inference of Genetic Effect Sizes and PK Parameters in Nonlinear Mixed-Effects Models](https://arxiv.org/abs/2604.14364) (pre-rebuttal version, final version arriving soon).
 
 ### Two papers accepted at ICLR! See you in SF!
 
-A. Hartikainen, **J. Martinelli**, M. Balik, H. Lähdesmäki. [Joint Prior-Fitted Prediction for Partially Observed Multivariate Time Series
-](https://openreview.net/forum?id=74CvVWINcF).
+A. Hartikainen, **J. Martinelli**, M. Balik, H. Lähdesmäki. [Joint Prior-Fitted Prediction for Partially Observed Multivariate Time Series ](https://openreview.net/forum?id=74CvVWINcF).
 
 Q-A. Nguyen, X. Zhang, D. Huang,  **J. Martinelli**<sup>°</sup>, S. Kaski<sup>°</sup>. [In-context Batch Black-Box Optimization via Flow Matching](https://arxiv.org/pdf/2610.20138).
 
